@@ -8,6 +8,6 @@ Se busca diseñar una PCB que permita integrar memorias Flash y RAM externas con
 ## [Señal SPI](/MemoryFlash_RAM)
 Se presento un error en la señal SPI ya que no presentaba la señal de pulsos de reloj en el tiempo adecuado generando error en el dato obtenido.
 <p align="center">
-  <img src="/Imagenes/SenalSPI_Bad.png" style="width: 45%; height: auto;" /  />
+  <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
 </p>
 
