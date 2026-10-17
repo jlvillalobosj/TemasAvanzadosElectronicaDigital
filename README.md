@@ -17,3 +17,9 @@ Se presento un error en la señal SPI ya que no presentaba la señal de pulsos d
   <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
 </p>
 
+## [Correr Flujo de diseño con TonyTipeout](/MemoryFlash_RAM)
+Se presento un error en la señal SPI ya que no presentaba la señal de pulsos de reloj en el tiempo adecuado generando error en el dato obtenido.
+<p align="center">
+  <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
+</p>
+
