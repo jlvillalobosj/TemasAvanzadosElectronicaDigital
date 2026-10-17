@@ -18,7 +18,7 @@ Se presento un error en la señal SPI ya que no presentaba la señal de pulsos d
 </p>
 
 ## [Correr Flujo de diseño con TinyTipeout](/MemoryFlash_RAM)
-Con el fin de evitar usar una unica cuenta en tinytapeout. cada vez que se haga un cambio y verificar se hizo un entorno de herramiwentas de forma local con el fin de relizar toda la simuaicon localmente, se realizo el fujo de sintesis
+Con el fin de evitar usar una unica cuenta en tinytapeout. cada vez que se haga un cambio y verificar se hizo un entorno de herramiwentas de forma local con el fin de relizar toda la simuaicon localmente, se realizo el fujo de sintesis (30 septiembre)
 <p align="center">
   <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
 </p>
