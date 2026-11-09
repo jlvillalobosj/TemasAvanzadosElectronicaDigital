@@ -11,7 +11,7 @@ Se busca diseñar una PCB que permita integrar memorias Flash y RAM externas con
   <img src="/Imagenes/PCB_Memories.png" style="width: 45%; height: auto;" /  />
 </p>
 
-## [Señal SPI](/MemoryFlash_RAM)
+## [Señal SPI](/SPI_MemoryFlash)
 Se presento un error en la señal SPI ya que no presentaba la señal de pulsos de reloj en el tiempo adecuado generando error en el dato obtenido. Se bajo el archivo orioginal donde se encontrron algunos cambios que causaban el desplazamiento de la señal MOSI causando una secuencia de conteo de pulsos de reloj erronea lo que terminaba en un dato equivocado por parte de la señal de reloj
 <p align="center">
   <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
