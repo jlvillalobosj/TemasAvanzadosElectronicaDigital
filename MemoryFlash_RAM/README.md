@@ -76,3 +76,6 @@ Esta memoria permite almacenar información de identificación y configuración 
 
 ## JLCPCB
 Al realizar el pedido por JLCPCB, se encontro que por la cantidad de componentes usados en la PCB, el costo total del pedido eran de 250 dolares (Mucho para el presupuesto :'v) con lo que se incluia 5 PCBs y dos de estas completamente ensambladas, por lo que se pocedio a usar la V1 que contaba únicamente con el acceso a la memoria flash y la memoria RAM por un valor de 70 dolares.
+<p align="center">
+  <img src="../Imagenes/PCB_V1.png" style="width: 45%; height: auto;" /  />
+</p>
