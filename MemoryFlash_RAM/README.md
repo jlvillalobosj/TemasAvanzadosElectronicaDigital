@@ -74,6 +74,12 @@ Se incorporó una memoria EEPROM 24LC64, con una capacidad de 64 Kbit (8 KB) e i
 
 Esta memoria permite almacenar información de identificación y configuración USB, así como el firmware del controlador. Durante el arranque, el CY7C68013A puede consultar la EEPROM y cargar la información correspondiente a su memoria interna, permitiendo inicializar el dispositivo sin depender necesariamente de una carga de firmware desde el computador en cada encendido.
 
+## Producto final
+La PCB obtenida se presenta a continuacion, y el diagrama de flujo diseñado que se uso de base para la creacion de la tarjeta.
+<p align="center">
+  <img src="/Imagenes/PCB_Memories.png" style="width: 45%; height: auto;" /  />
+</p>
+
 ## JLCPCB
 Al realizar el pedido por JLCPCB, se encontro que por la cantidad de componentes usados en la PCB, el costo total del pedido eran de 250 dolares (Mucho para el presupuesto :'v) con lo que se incluia 5 PCBs y dos de estas completamente ensambladas, por lo que se pocedio a usar la V1 que contaba únicamente con el acceso a la memoria flash y la memoria RAM por un valor de 70 dolares.
 <p align="center">
