@@ -1,6 +1,2 @@
-# Interfaz de Memorias Flash y RAM Externas para TinyTapeout
-Este proyecto busca diseñar y desarrollar una PCB de expansión para una tarjeta TinyTapeout, que permita adaptar e integrar memorias Flash y RAM externas al sistema digital implementado.
-La tarjeta estará orientada a ampliar las capacidades de almacenamiento y facilitar la interacción con los módulos digitales desarrollados en la plataforma.
-Se busca incorporar interfaces que permitan programar las memorias y desarrollar funcionalidades de análisis lógico para capturar, monitorear y visualizar señales digitales durante las 
-pruebas y la depuración de los diseños. De esta manera, la PCB pretende convertirse en una herramienta de apoyo para el desarrollo, la validacióny la experimentación con sistemas digitales
-basados en TinyTapeout, integrando en una misma plataforma recursos de memoria, programación y análisis de señales.
+# Memoria Flash
+Para el desarrollo de esta práctica se empleó una memoria Flash externa como medio de almacenamiento no volátil para el procesador FemtoRV32. Esta permite almacenar el programa que será ejecutado por el núcleo RISC-V y acceder directamente a las instrucciones durante su ciclo de ejecución, sin necesidad de cargarlas previamente en la memoria RAM. Para ello, se utiliza una interfaz SPI (Serial Peripheral Interface), mediante la cual el procesador puede recuperar la información almacenada a través de un módulo controlador denominado MappedSPIFlash
