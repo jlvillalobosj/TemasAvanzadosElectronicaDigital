@@ -21,6 +21,11 @@ Para comprender la integración, es necesario distinguir dos grupos de señales:
 ## Simulación
 Durante el proceso de simulación de la memoria en ASDDDDDDDDDDDDDD se encontró un problema con la cantidad de pulsos enviado por la señal MOSI ya que cuando esta se enviaba los pulsos de la señal de reloj no correspondía con los esperados para una señal ideal, causando un total de 65 pulsos de reloj cuando se esperaban 64 como se presenta en la siguiente imagen, esto causa que la señal MOSI presente una inconsistencia en el valor obtenido, al realizar una investigación de la causa de esta se encontraron dos factores principales
 
+<p align="center">
+  <img src="../Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
+</p>
+### Documentacion corregida.
+Al revisar los archivos editados se encontraron dos principales causas, el primero corresponde al archivo de la carpeta sim_spi_flash al archivo spiflash, ya que el parametro "**io1_oe**" correspondiente a una señal output enable por el cual controla si el módulo spiflash puede escribir un valor en el pin io1 o si debe dejarlo en alta impedancia (Z), es decir controla si la Flash tiene habilitada la salida.
 ## FPGA
 
 
