@@ -12,6 +12,9 @@ Entre las principales señales utilizadas en una memoria RAM se encuentran:
 Estas señales permiten que el controlador gestione el acceso a la memoria, seleccionando las posiciones de almacenamiento y determinando cuándo y cómo se transfieren los datos.
 
 ## Instrucciones de la memoria RAM.
+<p align="center">
+  <img src="../Imagenes/CuadroInstruccionesRAM.png" style="width: 40%; height: auto;" /  />
+</p>
 
 ## Interfaz entre FemtoRV32 y el controlador Flash
 Para comprender la integración, es necesario distinguir dos grupos de señales:
