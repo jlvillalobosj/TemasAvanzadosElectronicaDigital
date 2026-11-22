@@ -25,8 +25,8 @@ Se integró una memoria RAM externa como espacio de almacenamiento temporal para
   <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
 </p>
 
-## [Correr Flujo de diseño con TinyTipeout](/MemoryFlash_RAM)
-Con el fin de evitar usar una unica cuenta en tinytapeout. cada vez que se haga un cambio y verificar se hizo un entorno de herramiwentas de forma local con el fin de relizar toda la simuaicon localmente, se realizo el fujo de sintesis (30 septiembre)
+## [Simulacion CocoTestBench](/MemoryFlash_RAM)
+Es un framework que permite hacer pruebas de una unidad bajo prueba que tenga verilog y VHDL (5 Octuber 1:10:01), cuenta con una interfaz con Python generando una señal tanto para la memoria flash como para la memoria RAM y evaluar si el funcionamiento se estas respectivas señales es el esperado
 <p align="center">
   <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
 </p>
