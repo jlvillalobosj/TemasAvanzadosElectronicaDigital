@@ -16,7 +16,7 @@ Se implementó una memoria Flash externa como medio de almacenamiento de instruc
 
 Se presento un error en la señal SPI ya que no presentaba la señal de pulsos de reloj en el tiempo adecuado generando error en el dato obtenido. Se bajo el archivo orioginal donde se encontrron algunos cambios que causaban el desplazamiento de la señal MOSI causando una secuencia de conteo de pulsos de reloj erronea lo que terminaba en un dato equivocado por parte de la señal de reloj
 <p align="center">
-  <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
+  <img src="/Imagenes/SPISignal.png" style="width: 100%; height: auto;" /  />
 </p>
 
 ## [Funcionamiento memoria RAM](/MemoryFlash_RAM)
