@@ -19,7 +19,7 @@ Se presento un error en la señal SPI ya que no presentaba la señal de pulsos d
   <img src="/Imagenes/SPISignal.png" style="width: 100%; height: auto;" /  />
 </p>
 
-## [Funcionamiento memoria RAM](/MemoryFlash_RAM)
+## [Funcionamiento memoria RAM](/SPI_MemoryRAM)
 Se integró una memoria RAM externa como espacio de almacenamiento temporal para el procesador Femto, permitiendo almacenar y acceder a datos durante la ejecución de los programas. Esta permite realizar operaciones de lectura y escritura, proporcionando espacio de trabajo utilizados por la arquitectura RISC-V. Adicionalmente, se analizaron los módulos de implementación y adaptación de la memoria, evaluando su funcionamiento y compatibilidad con las instrucciones del conjunto RISC-V, con el fin de identificar posibles limitaciones en las operaciones de acceso a memoria.
 <p align="center">
   <img src="/Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
