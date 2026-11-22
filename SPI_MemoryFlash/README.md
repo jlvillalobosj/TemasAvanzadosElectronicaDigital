@@ -44,7 +44,11 @@ Durante el proceso de simulación de la memoria en tinytapeout/cores/sim_spiflas
 </p>
 con el fin de solucionar estos inconvenientes se procedió a revisar los archivos editados se encontraron dos principales causas, el primero corresponde al archivo de la carpeta sim_spi_flash al archivo spiflash, ya que el parametro "**io1_oe**" correspondiente a una señal output enable por el cual controla si el módulo spiflash puede escribir un valor en el pin io1 o si debe dejarlo en alta impedancia (Z), es decir controla si la Flash tiene habilitada la salida.
 
-Por otro lado, con el fin de evitar el inconveniente que al activar la señal del *chip select* se encontraran pulsos de reloj que no correspondían a los datos esperados fue necesario reiniciar la señal de reloj CLK cuadno se activara el estado del *WAIT_STRB* correspondiente a la señal *rstrb* indicando la lectura de una señal. La simulacion corregida se presenta en la siguiente imagen
+Por otro lado, con el fin de evitar el inconveniente que al activar la señal del *chip select* se encontraran pulsos de reloj que no correspondían a los datos esperados fue necesario reiniciar la señal de reloj CLK cuadno se activara el estado del *WAIT_STRB* correspondiente a la señal *rstrb* indicando la lectura de una señal. La simulacion corregida se presenta en la siguiente imagen:
+
+<p align="center">
+  <img src="../Imagenes/FlashCorregida.png" style="width: 100%; height: auto;" /  />
+</p>
 
 ## FPGA
 
