@@ -20,7 +20,7 @@ La comunicación utiliza cuatro señales principales:
 - **MISO**: Master In Slave Out. Después de transmitir el comando y la dirección, la memoria Flash comienza a enviar los datos almacenados en la ubicación solicitada mediante la señal MISO. El controlador sincroniza la recepción con el reloj SPI y almacena los bits recibidos en un registro interno hasta completar la palabra de datos.
 - **Finalización de la transacción**: Cuando se completa la recepción, el controlador finaliza la operación, libera la selección de la memoria colocando CS_N nuevamente en nivel alto y desactiva la señal de ocupado (rbusy). De esta manera, los datos pueden ser entregados al sistema de memoria del procesador. Este mecanismo permite que el procesador realice solicitudes de lectura sin tener que controlar individualmente las señales SPI.
 <p align="center">
-  <img src="../Imagenes/SPISignal.png" style="width: 100%; height: auto;" /  />
+  <img src="../Imagenes/SPISignal.png" style="width: 60%; height: auto;" /  />
 </p>
 
 ## Implementación interna del módulo MappedSPIFlash
@@ -33,16 +33,19 @@ A nivel de hardware, el módulo MappedSPIFlash implementa una máquina de estado
 - 
 ## Diagrama de flujo
 <p align="center">
-  <img src="../Imagenes/DiagrmaSPIFLah.png" style="width: 100%; height: auto;" /  />
+  <img src="../Imagenes/DiagrmaSPIFLah.png" style="width: 60%; height: auto;" /  />
 </p>
+
 ## Simulación
-Durante el proceso de simulación de la memoria en ASDDDDDDDDDDDDDD se encontró un problema con la cantidad de pulsos enviado por la señal MOSI ya que cuando esta se enviaba los pulsos de la señal de reloj no correspondía con los esperados para una señal ideal, causando un total de 65 pulsos de reloj cuando se esperaban 64 como se presenta en la siguiente imagen, esto causa que la señal MOSI presente una inconsistencia en el valor obtenido, al realizar una investigación de la causa de esta se encontraron dos factores principales
+Durante el proceso de simulación de la memoria en tinytapeout/cores/sim_spiflash/spiflash.v se encontró un problema con la cantidad de pulsos enviado por la señal MOSI ya que cuando esta se enviaba los pulsos de la señal de reloj no correspondía con los esperados para una señal ideal, causando un total de 65 pulsos de reloj cuando se esperaban 64 como se presenta en la siguiente imagen, esto causa que la señal MOSI presente una inconsistencia en el valor obtenido, al realizar una investigación de la causa de esta se encontraron dos factores principales.
 
 <p align="center">
   <img src="../Imagenes/SenalSPI_Bad.png" style="width: 100%; height: auto;" /  />
 </p>
-### Documentacion corregida.
-Al revisar los archivos editados se encontraron dos principales causas, el primero corresponde al archivo de la carpeta sim_spi_flash al archivo spiflash, ya que el parametro "**io1_oe**" correspondiente a una señal output enable por el cual controla si el módulo spiflash puede escribir un valor en el pin io1 o si debe dejarlo en alta impedancia (Z), es decir controla si la Flash tiene habilitada la salida.
+con el fin de solucionar estos inconvenientes se procedió a revisar los archivos editados se encontraron dos principales causas, el primero corresponde al archivo de la carpeta sim_spi_flash al archivo spiflash, ya que el parametro "**io1_oe**" correspondiente a una señal output enable por el cual controla si el módulo spiflash puede escribir un valor en el pin io1 o si debe dejarlo en alta impedancia (Z), es decir controla si la Flash tiene habilitada la salida.
+
+Por otro lado, con el fin de evitar el inconveniente que al activar la señal del *chip select* se encontraran pulsos de reloj que no correspondían a los datos esperados fue necesario reiniciar la señal de reloj CLK cuadno se activara el estado del *WAIT_STRB* correspondiente a la señal *rstrb* indicando la lectura de una señal. La simulacion corregida se presenta en la siguiente imagen
+
 ## FPGA
 
 
