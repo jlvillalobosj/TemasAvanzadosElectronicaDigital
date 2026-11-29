@@ -29,7 +29,7 @@ La comunicación se distribuye principalmente entre dos archivos:
 - femto_UN/src/MappedSPIRAM.v: genera las señales de comunicación SPI y gestiona las operaciones de lectura y escritura.
 
   <p align="center">
-  <img src="../Imagenes/SeñalesCntrolMemoriaRam.png" style="width: 40%; height: auto;" /  />
+  <img src="../Imagenes/SeñalesCntrolMemoriaRam.png" style="width: 60%; height: auto;" /  />
 </p>
 
 ## Instrucciones de la memoria RAM.
