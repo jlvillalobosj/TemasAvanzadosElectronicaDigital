@@ -44,7 +44,7 @@ Para realizar la prueba de escritura y lectura de la memoria SPI RAM, se selecci
 Adicionalmente, se modificó el bloque de registro de señales del testbench (tt_um_femto_TB.v), ajustando el rango de observación del arreglo de memoria de las posiciones 16–64 a las posiciones 0–11. Esto permitió visualizar directamente las posiciones en las que el programa almacena los datos de prueba y verificar los valores escritos.
 
   <p align="center">
-  <img src="../Imagenes/SenalSPI_RAM.png" style="width:60%; height: auto;" /  />
+  <img src="../Imagenes/SenalSPI_RAM.png" style="width:100%; height: auto;" /  />
 </p>
 
 ## Instrucciones de la memoria RAM.
