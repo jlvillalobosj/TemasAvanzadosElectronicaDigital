@@ -35,8 +35,8 @@ La comunicación se distribuye principalmente entre dos archivos:
 ## Diagrama de flujo Memoria RAM
 
   <p align="center">
-  <img src="../Imagenes/aRQUITECTURAsOFTWAREram .png" style="width:60%; height: auto;" /  />
   <img src="../Imagenes/Arquitectura FemtoRV32_ Simulación y FPGA.png" style="width:60%; height: auto;" /  />
+  <img src="../Imagenes/aRQUITECTURAsOFTWAREram .png" style="width:60%; height: auto;" /  />
 </p>
 
 ## Simulacion
