@@ -3,3 +3,12 @@ radicionalmente, podemos escribir un testbench directamente en Verilog. Sin emba
 <p align="center">
   <img src="/Imagenes/DiagramaCocoTB.png" style="width: 100%; height: auto;" /  />
 </p>
+
+| Característica | Testbench tradicional | Cocotb |
+|---|---|---|
+| Lenguaje | Verilog o VHDL | Python |
+| Implementación | Código HDL | Código Python |
+| Simulación | Simulador HDL | Simulador HDL |
+| Control de señales | Asignaciones HDL | Acceso a señales mediante Python |
+| Verificación | Condiciones y comprobaciones HDL | Assertions y funciones de Python |
+| Automatización | Mediante código HDL y herramientas de simulación | Mediante scripts y funciones Python |
