@@ -22,10 +22,10 @@ Se presento un error en la señal SPI ya que no presentaba la señal de pulsos d
 ## [Funcionamiento memoria RAM](/SPI_MemoryRAM)
 Se integró una memoria RAM externa como espacio de almacenamiento temporal para el procesador Femto, permitiendo almacenar y acceder a datos durante la ejecución de los programas. Esta permite realizar operaciones de lectura y escritura, proporcionando espacio de trabajo utilizados por la arquitectura RISC-V. Adicionalmente, se analizaron los módulos de implementación y adaptación de la memoria, evaluando su funcionamiento y compatibilidad con las instrucciones del conjunto RISC-V, con el fin de identificar posibles limitaciones en las operaciones de acceso a memoria.
 <p align="center">
-  <img src="/Imagenes/RAMmemoryIcon.png" style="width: 60%; height: auto;" /  />
+  <img src="/Imagenes/RAMmemoryIcon.png" style="width: 40%; height: auto;" /  />
 </p>
 
-## [Simulacion CocoTestBench](/MemoryFlash_RAM)
+## [Simulacion CocoTestBench](/CocoTB)
 Es un framework que permite hacer pruebas de una unidad bajo prueba que tenga verilog y VHDL (5 Octuber 1:10:01), cuenta con una interfaz con Python generando una señal tanto para la memoria flash como para la memoria RAM y evaluar si el funcionamiento se estas respectivas señales es el esperado
 <p align="center">
   <img src="/Imagenes/CocoTestBenchIcon.png" style="width: 60%; height: auto;" /  />
