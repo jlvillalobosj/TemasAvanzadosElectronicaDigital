@@ -107,4 +107,8 @@ Esta prueba valida funcionalmente la integración del procesador con la BRAM int
   <img src="../Imagenes/SimulacionGTKWAVE_BRAM.png" style="width: 100%; height: auto;" /  />
 </p>
 
+<p align="center">
+  <img src="../Imagenes/PruebaFPGA.png" style="width: 100%; height: auto;" /  />
+</p>
+
 
