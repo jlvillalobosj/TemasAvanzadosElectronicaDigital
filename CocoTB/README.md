@@ -151,4 +151,13 @@ Las dos pruebas implementadas se ejecutaron mediante Icarus Verilog y Cocotb.
 
 ## 5. Evidencia de simulación
 
-Se adjunta una captura de la terminal con los resultados de ejecución de las dos pruebas Cocotb.
+### Prueba only SPI FLASH
+<p align="center">
+  <img src="/Imagenes/PrimeraPruebcOCOtb.png" style="width: 100%; height: auto;" /  />
+</p>
+### Prueba de recuperacion desde la memoria flash por instruccion LUI
+<p align="center">
+  <img src="/Imagenes/PrimeraPruebcOCOtbInstruccionLUI.png" style="width: 100%; height: auto;" /  />
+</p>
+
+
