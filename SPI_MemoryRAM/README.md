@@ -87,6 +87,15 @@ La simulación se realizó con Icarus Verilog y se inspeccionaron las señales m
 
 En la gráfica se identifican las instrucciones recuperadas desde la BRAM en la señal mem_rdata, así como las señales de lectura y escritura de memoria:
 
+| Característica | Testbench tradicional |
+|---|---|
+| mem_addr |Dirección utilizada por el procesador. | 
+| mem_rdata | Instrucciones o datos leídos desde BRAM. |
+| mem_wdata | Datos enviados durante una escritura. | 
+| mem_wmask | Habilitación de los bytes que se escriben. |
+| mem_rstrb | Solicitud de lectura. |
+| leds[7:0] | Resultado de la escritura en el registro de LEDs. |
+
 Se verificó que el procesador ejecuta correctamente la secuencia de instrucciones y escribe 0x0000000F en la dirección 0x00004000, provocando que la salida de LEDs cambie de 0x00 a 0x0F.
 Resultado de simulación: TEST PASSED: LEDs = 0f.
 
