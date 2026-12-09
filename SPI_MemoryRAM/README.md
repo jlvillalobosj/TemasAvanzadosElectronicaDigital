@@ -57,3 +57,45 @@ Adicionalmente, se modificó el bloque de registro de señales del testbench (tt
 
 
 ## FPGA
+Como en esta primera implementación no disponemos de una memoria externa para almacenar el firmware, utilizaremos la Block RAM (BRAM) interna de la FPGA Artix-7 de la Nexys 4.
+
+Para ello, reutilizamos y adaptamos archivos de los proyectos FemtoRV y TinyTapeout, integrando el procesador FemtoRV32 con un módulo de memoria BRAM que se inicializa mediante el archivo firmware/firmware.hex.
+
+### Arquitectura implementada
+
+La integración inicial está compuesta por:
+
+**FemtoRV32:** procesador RISC-V encargado de ejecutar las instrucciones.
+
+**BRAM interna:** almacena el firmware y proporciona las instrucciones al procesador.
+
+**Registro de LEDs:** permite comprobar las operaciones de escritura del procesador mediante las salidas de la FPGA.
+
+### Simulación y verificación en GTKWave
+
+Se desarrolló un firmware sencillo en ensamblador para comprobar la comunicación entre el procesador y la BRAM. Este programa ejecuta cuatro instrucciones:
+
+**LUI:** carga la dirección del registro de LEDs (0x00004000).
+
+**ADDI:** prepara el valor 0x0000000F.
+
+**SW:** escribe el valor en el registro de LEDs.
+
+**JAL:** mantiene el procesador en un bucle infinito.
+
+La simulación se realizó con Icarus Verilog y se inspeccionaron las señales mediante GTKWave.
+
+En la gráfica se identifican las instrucciones recuperadas desde la BRAM en la señal mem_rdata, así como las señales de lectura y escritura de memoria:
+
+Se verificó que el procesador ejecuta correctamente la secuencia de instrucciones y escribe 0x0000000F en la dirección 0x00004000, provocando que la salida de LEDs cambie de 0x00 a 0x0F.
+Resultado de simulación: TEST PASSED: LEDs = 0f.
+
+Esta prueba valida funcionalmente la integración del procesador con la BRAM interna y el registro de LEDs en simulación. El siguiente paso será sintetizar e implementar el diseño en la Nexys 4 para realizar la prueba física en la FPGA.
+
+
+
+<p align="center">
+  <img src="../Imagenes/SimulacionGTKWAVE_BRAM.png" style="width: 40%; height: auto;" /  />
+</p>
+
+
