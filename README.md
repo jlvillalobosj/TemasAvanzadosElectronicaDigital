@@ -4,12 +4,13 @@ Se busca diseñar una PCB que permita integrar memorias Flash y RAM externas con
 <p align="center">
   <img src="/Imagenes/PCB_Memories.png" style="width: 45%; height: auto;" /  />
 </p>
-
+<!--
 ## [16 Septembre...Dioferencia entre Multiplicacion por hardware y software](/MemoryFlash_RAM)
 Se busca diseñar una PCB que permita integrar memorias Flash y RAM externas con una tarjeta TinyTapeout, incorporando interfaces para la programación de los dispositivos y la implementación de un analizador lógico que facilite la captura y visualización de señales digitales.
 <p align="center">
   <img src="/Imagenes/PCB_Memories.png" style="width: 45%; height: auto;" /  />
 </p>
+-->
 
 ## [Funcionamiento memoria FLASH](/SPI_MemoryFlash)
 Se implementó una memoria Flash externa como medio de almacenamiento de instrucciones para el procesador Femto, basado en la arquitectura RISC-V. Su integración permite almacenar y suministrar las instrucciones que serán ejecutadas por el procesador, mediante una interfaz de comunicación SPI. 
